@@ -1,0 +1,1 @@
+IIFE （Imdiately Invoked Function Expression 立即执行的函数表达式）
